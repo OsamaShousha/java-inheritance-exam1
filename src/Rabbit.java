@@ -18,6 +18,6 @@ public class Rabbit extends Animal{
 
     @Override
     public String toString(){
-        return getName() +" has"+ getAge()+"years old" + "has color"+ getColor();
+        return getName() +" has"+ " "+getAge()+" "+"years old and has color"+" "+ getColor();
     }
 }

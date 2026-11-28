@@ -1,4 +1,9 @@
 public abstract class Animal {
+    public static final int MIN_AGE = 0;
+    public static final int MAX_AGE = 50;
+    public static final String DEFAULT_NAME = "Unknown";
+
+
     private String name;
     private int age;
 
@@ -16,10 +21,10 @@ public abstract class Animal {
     }
 
     public void setAge(int age) {
-        if (age > 0) {
+        if (age > MIN_AGE && age <= MAX_AGE){
             this.age = age;
         } else {
-            System.out.println("Invalid age: " + age + " years. Age is still " + this.age + " years");
+            System.out.println("Invalid age: " + age + ". Must be between " + MIN_AGE + " and " + MAX_AGE);
         }
     }
 

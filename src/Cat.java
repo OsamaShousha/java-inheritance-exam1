@@ -19,6 +19,6 @@ public class Cat extends Animal {
 
    @Override
    public String toString() {
-        return getName() +" has " +" "+ getIsVaccinated();
+        return getName() +" has " +" "+ "Vaccinat status"+ " " +getIsVaccinated();
    }
 }
