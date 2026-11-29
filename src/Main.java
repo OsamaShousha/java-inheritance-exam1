@@ -31,7 +31,16 @@ public class Main {
 
 
 
+Animal[] animals = {
+         new Dog(name, age,extra ),
+         new Cat(name, age),
+         new Rabbit()
+      };
 
+      for(int i = 0; i< animals.length; i++){
+          Animal animal = animals[i];
+          System.out.println(animal);
+      }
 
 
 
