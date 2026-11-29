@@ -15,7 +15,7 @@ public class Main {
       int age = Integer.parseInt(splitDescription[1].trim());
       String extra = splitDescription[2].trim();
 
-      if(animalType.equalsIgnoreCase("Dog")){
+      if( animalType.equalsIgnoreCase("Dog")){
           Dog dog = new Dog(name, age, extra);// extra is ownerName
           System.out.println(dog);
       }else if(animalType.equalsIgnoreCase("Rabbit")){

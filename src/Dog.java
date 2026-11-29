@@ -1,6 +1,11 @@
 public class Dog extends Animal {
     private String ownerName;
 
+
+    public Dog() {
+
+    }
+
     public Dog(String name, int age, String ownerName){
         super(name, age);
         setOwnerName(ownerName);

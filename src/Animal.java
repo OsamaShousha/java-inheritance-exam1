@@ -7,6 +7,10 @@ public abstract class Animal {
     private String name;
     private int age;
 
+    public Animal() {
+    }
+
+
     public Animal(String name, int age){
         setName(name);
         setAge(age);

@@ -1,6 +1,11 @@
 public class Cat extends Animal {
     private boolean isVaccinated;
 
+
+    public Cat() {
+
+    }
+
     public Cat(String name, int age, boolean isVaccinated){
         super(name, age);
        setIsVaccinated(isVaccinated);

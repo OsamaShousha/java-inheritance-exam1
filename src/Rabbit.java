@@ -1,6 +1,11 @@
 public class Rabbit extends Animal{
     private  String color;
 
+
+    public Rabbit() {
+
+    }
+
     public Rabbit(String name, int age, String color){
         super(name, age);
         setColor(color);
