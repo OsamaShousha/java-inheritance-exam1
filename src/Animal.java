@@ -2,15 +2,18 @@ public abstract class Animal {
     public static final int MIN_AGE = 0;
     public static final int MAX_AGE = 50;
     public static final String DEFAULT_NAME = "Unknown";
+    public int s;
+
+
 
 
     private String name;
     private int age;
-
+//zero parameter constractor;
     public Animal() {
     }
 
-
+//parameter constractor
     public Animal(String name, int age){
         setName(name);
         setAge(age);
@@ -40,8 +43,12 @@ public abstract class Animal {
         return this.age;
     }
 
+
+
+    public abstract void run();
+
 @Override
-    public abstract String toString();
+    public abstract String toString();//inheritance from Object parent
 
 
 

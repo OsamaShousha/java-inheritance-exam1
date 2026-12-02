@@ -22,12 +22,21 @@ public class Cat extends Animal {
     public void setIsVaccinated(boolean isVaccinated){
         this.isVaccinated = isVaccinated;
         if(isVaccinated) {
-            System.out.println(getName()+ "Is vaccinated ");
+            System.out.println(getName()+ " Is vaccinated ");
         }
     }
 
+
+    @Override
+    public void run(){
+        System.out.println("Cat say I can run");
+    }
+
+
+
+
    @Override
    public String toString() {
-        return getName() +" has " +" "+ "Vaccinat status"+ " " +getIsVaccinated();
+        return "Cat has name: "+getName() +" and " +" "+ "Vaccinat status: "+ " " +getIsVaccinated() ;
    }
 }

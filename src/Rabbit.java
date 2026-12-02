@@ -22,7 +22,12 @@ public class Rabbit extends Animal{
     }
 
     @Override
+    public void run(){
+        System.out.println("Rabbit say I can run");
+    }
+
+    @Override
     public String toString(){
-        return getName() +" has"+ " "+getAge()+" "+"years old and has color"+" "+ getColor();
+        return "Rabbit has name: "+getName() +"  and has"+ " "+getAge()+" "+"years old and has color"+" "+ getColor();
     }
 }
